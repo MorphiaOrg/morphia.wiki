@@ -1,6 +1,6 @@
 #Be optimistic, but not **too** much
 
-There are many ways to manage [concurrency controls](http://en.wikipedia.org/wiki/Concurrency_control) for MongoDB. One way that [Morphia](http://code.google.com/p/morphia) does this is by supplying a special annotation, `@Version`. [Morphia](http://code.google.com/p/morphia) is a lightweight, type safe, and type preserving, java-based mapper for MongoDB; in simple terms it allows you to save java objects to and from MongoDB, and without writing much code. The [Morphia](http://code.google.com/p/morphia) `@Version` annotation is used to provide optimistic locking when updating an Entity; this makes sure that changes made by multiple clients don't stomp on each other -- at least not without generating an error. 
+There are many ways to manage [concurrency controls](http://en.wikipedia.org/wiki/Concurrency_control) for MongoDB. One way that [Morphia](https://github.com/mongodb/morphia) does this is by supplying a special annotation, `@Version`. [Morphia](https://github.com/mongodb/morphia) is a lightweight, type safe, and type preserving, java-based mapper for MongoDB; in simple terms it allows you to save java objects to and from MongoDB, and without writing much code. The [Morphia](http://code.google.com/p/morphia) `@Version` annotation is used to provide optimistic locking when updating an Entity; this makes sure that changes made by multiple clients don't stomp on each other -- at least not without generating an error.
 
 This type of concurrency control will let anyone read the entity, but will check when writes occur that no one has updated between your read and update. To do this you just need a special field on the entity; we can increment this field as each update happens to provide these assurances. This concurrency model helps when you update a single entity at a time, but not for multiple updates.
 
@@ -21,10 +21,10 @@ class Person {
 ```
 
 ##The Plan
-Now that we have our class properly mocked up, and annotated, we can start to create some test instances and check things out. The goal of this test is to show that with a single line of code in our entity (model) we can make sure that nobody accidentally saves over something that has already been updated.   
+Now that we have our class properly mocked up, and annotated, we can start to create some test instances and check things out. The goal of this test is to show that with a single line of code in our entity (model) we can make sure that nobody accidentally saves over something that has already been updated.
 
 ###Setup
-Now we create our [Datastore](http://code.google.com/p/morphia/wiki/Datastore) which will used to access mongodb. We then create a `new Person(...)` and save me.
+Now we create our [Datastore](https://github.com/mongodb/morphia/wiki/Datastore) which will used to access mongodb. We then create a `new Person(...)` and save me.
 
 ```java
 Datastore ds = ...;
@@ -34,14 +34,14 @@ Person me = new Person("Scott Hernandez");
 ds.save(me) // all good
 ```
 
-After the `save(...)` has completed our person now has a value stored in the `@Version` field which will be used by [Morphia](http://code.google.com/p/morphia) to manage things for us. If you look you will see that by default it is a counter set to the current milliseconds, but it could be a mono-atomically increasing number as well.
+After the `save(...)` has completed our person now has a value stored in the `@Version` field which will be used by [Morphia](https://github.com/mongodb/morphia) to manage things for us. If you look you will see that by default it is a counter set to the current milliseconds, but it could be a mono-atomically increasing number as well.
 
 ###Handling The Error
 
 ```java
 Person meAgain = ds.get(Person.class, "Scott Hernandez");
 
-me.setPhone("111-376-7379"); 
+me.setPhone("111-376-7379");
 ds.save(me); // now "me" and "meAgain" are different versions
 
 try {
@@ -77,4 +77,4 @@ obj.version = newVersion;
 ```
 
 ##Wrap-up
-Using `@Version` is trivial in [Morphia](http://code.google.com/p/morphia). It provides additional concurrency control from what MongoDB offers without costing anything but a little extra space per Entity and very tiny bit of extra work on matching/updating. This type of optimistic locking pattern is very easy for any framework to implement and solves many problems that read-world developers have. Some frameworks not only support optimistic, but also a form of pessimistic locking; you can create an external document, a lock basically, to indicate that the update is in process for some other document, like the [Doctrine PHP ODM](http://www.doctrine-project.org/projects/mongodb_odm/1.0/docs/reference/introduction/en) framework does. I'm sure that many mappers -- which include Morphia, Doctrine and MongoKit, and more -- have implemented optimistic concurrency controls like this.
+Using `@Version` is trivial in [Morphia](https://github.com/mongodb/morphia). It provides additional concurrency control from what MongoDB offers without costing anything but a little extra space per Entity and very tiny bit of extra work on matching/updating. This type of optimistic locking pattern is very easy for any framework to implement and solves many problems that read-world developers have. Some frameworks not only support optimistic, but also a form of pessimistic locking; you can create an external document, a lock basically, to indicate that the update is in process for some other document, like the [Doctrine PHP ODM](http://www.doctrine-project.org/projects/mongodb_odm/1.0/docs/reference/introduction/en) framework does. I'm sure that many mappers -- which include Morphia, Doctrine and MongoKit, and more -- have implemented optimistic concurrency controls like this.

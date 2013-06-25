@@ -9,7 +9,7 @@
 - Fix validation for Index on Embedded object fields in an array
 - Validate/Translate sort/order in Query
 - And more... https://code.google.com/p/morphia/issues/list?can=1&q=label%3AMilestone-Release0.99.1
-  
+
 #0.99.1=
 **unreleased**:
 - **Requires** mongodb java driver 2.7+
@@ -70,7 +70,7 @@
 - `@Indexed` now works on embedded classes
 - `@EntityListeners` now created only once per type
 - `ObjectFactory` used to create entities, List/Map/Set defaults, converters and `@EntityListeners` classes
-  
+
 
 
 #0.96
@@ -80,7 +80,7 @@
 - Java-field name or the saved field name can be used in [Query](Query)
 - `UpdateResults` now only called `WriteResult.getLastError()` when methods called
 - various Converter enhancements (support in lists and maps with @Embedded)
-- 1.5 Java support back 
+- 1.5 Java support back
 
 #0.95
 **2010-08-23**:
@@ -101,16 +101,16 @@
 
 #0.94
 **2010-07-14**:
-- Added support for [custom @Id classes](http://code.google.com/p/morphia/issues/detail?id=37)(embed complex type) 
+- Added support for [custom @Id classes](https://github.com/mongodb/morphia/issues/37)(embed complex type)
 - Added `@AlsoLoad` to load renamed fields
 - `UpdateOperations` now generic (_breaking change_)
 - Datastore.createUpdateOperation(`Class<T>`) (_breaking change_)
 - Added `Datastore.findAndModify/findAndDelete`
-- Added `@Entity` attribute of `noStoredClassname[=true]` 
-- ([Issue73-Add Auth Support to Morphia.createDatastore(...)](http://code.google.com/p/morphia/issues/detail?id=73))
+- Added `@Entity` attribute of `noStoredClassname[=true]`
+- ([Issue73-Add Auth Support to Morphia.createDatastore(...)](https://github.com/mongodb/morphia/issues/73))
 - Added startsWith to query filters
-- Better query validation error messages and less false-positives 
-- Bug fixes 
+- Better query validation error messages and less false-positives
+- Bug fixes
 
 #0.93
 **2010-06-13**:
