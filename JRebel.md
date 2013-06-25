@@ -30,12 +30,11 @@ new JRebelExtension(morphia);
 
 ###Maven
 - If you use Maven2 to manage your project, you can reference the Extension as a dependency.
-  - Repo: `http://morphia.googlecode.com/svn/mavenrepo/`
   - Project Settings: 
 ```xml
 <dependency>
 	<groupId>com.google.code.morphia</groupId>
 	<artifactId>morphia-jrebel-plug</artifactId>
-	<version>1.0-SNAPSHOT</version>
+	<version>###</version>
 </dependency>
 ```
