@@ -16,12 +16,11 @@ MorphiaLoggerFactory.registerLogger(SLF4JLoggerImplFactory.class);
 
 ###Maven
 - If you use Maven2 to manage your project, you can reference Morphia as a dependency.
- - Repo: `http://morphia.googlecode.com/svn/mavenrepo/`
  - Project Settings: 
 ```xml
 <dependency>
         <groupId>com.google.code.morphia</groupId>
         <artifactId>morphia-logging-slf4j</artifactId>
-        <version>0.99</version>
+        <version>###</version>
 </dependency>
 ```
