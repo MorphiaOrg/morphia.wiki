@@ -6,7 +6,7 @@ Morphia depends on the following third party JARs:
     - [CGLib](http://sourceforge.net/projects/cglib/files/)
     - [ProxyToys](http://proxytoys.codehaus.org/download.html)
 
-If you use [Maven2](http://maven.apache.org) to build your project, it will automatically download all dependencies for you.
+If you use [Maven](http://maven.apache.org) to build your project, it will automatically download all dependencies for you.
 
 #Including Morphia (in your project)
 
@@ -16,7 +16,7 @@ Add the dependencies above to your class-path and compile.
 
 ##Through Maven
 
-- If you use Maven2 to manage your project, you can reference Morphia as a dependency.
+- If you use Maven to manage your project, you can reference Morphia as a dependency.
 - Project Settings: 
 
 ```xml
@@ -44,4 +44,4 @@ Add the dependencies above to your class-path and compile.
 
 ##From Source
 
-You can check out from subversion and build it yourself. You will need [Maven2](http://maven.apache.org) for this. After you've [checked out](https://github.com/mongodb/morphia.git) the project, change into the morphia directory, and run `mvn install` (**Note**: Will need to have Mongo running locally for the tests to pass).
+You can check out from subversion and build it yourself. You will need [Maven](http://maven.apache.org) for this. After you've [checked out](https://github.com/mongodb/morphia.git) the project, change into the morphia directory, and run `mvn install` (**Note**: Will need to have Mongo running locally for the tests to pass).

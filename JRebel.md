@@ -29,7 +29,7 @@ new JRebelExtension(morphia);
 ##Dependencies
 
 ###Maven
-- If you use Maven2 to manage your project, you can reference the Extension as a dependency.
+- If you use Maven to manage your project, you can reference the Extension as a dependency.
   - Project Settings: 
 ```xml
 <dependency>

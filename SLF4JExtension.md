@@ -15,7 +15,7 @@ MorphiaLoggerFactory.registerLogger(SLF4JLoggerImplFactory.class);
 - [SLF4J](http://www.slf4j.org)
 
 ###Maven
-- If you use Maven2 to manage your project, you can reference Morphia as a dependency.
+- If you use Maven to manage your project, you can reference Morphia as a dependency.
  - Project Settings: 
 ```xml
 <dependency>

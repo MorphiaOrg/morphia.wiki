@@ -38,7 +38,7 @@ You can look at the code [here](https://github.com/mongodb/morphia/blob/master/v
 - [Hibernate Validation](http://www.hibernate.org/subprojects/validator.html)(4.1.0)
 
 ###Maven
-- If you use Maven2 to manage your project, you can reference Morphia as a dependency.
+- If you use Maven to manage your project, you can reference Morphia as a dependency.
     - Project Settings: 
 ```xml
 <dependency>
