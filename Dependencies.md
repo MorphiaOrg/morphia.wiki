@@ -17,7 +17,6 @@ Add the dependencies above to your class-path and compile.
 ##Through Maven
 
 - If you use Maven2 to manage your project, you can reference Morphia as a dependency.
-- Repo: `http://morphia.googlecode.com/svn/mavenrepo/`
 - Project Settings: 
 
 ```xml
@@ -45,4 +44,4 @@ Add the dependencies above to your class-path and compile.
 
 ##From Source
 
-You can check out from subversion and build it yourself. You will need [Maven2](http://maven.apache.org) for this. After you've [checked out](http://code.google.com/p/morphia/source/checkout) the project, change into the morphia directory, and run `mvn install` (**Note**: Will need to have Mongo running locally for the tests to pass).
+You can check out from subversion and build it yourself. You will need [Maven2](http://maven.apache.org) for this. After you've [checked out](https://github.com/mongodb/morphia.git) the project, change into the morphia directory, and run `mvn install` (**Note**: Will need to have Mongo running locally for the tests to pass).
