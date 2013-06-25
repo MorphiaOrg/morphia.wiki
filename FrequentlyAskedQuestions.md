@@ -76,7 +76,7 @@ You can but a reference is made up of the collection name + the `_id` field valu
  
 ##Huh, why is there a className field in my Document?  Can I remove it?
 
-Yes, you can; look (here)[EntityAnnotation#Class_name_in_document_and_how_to_suppress_it]
+Yes, you can; look [here](https://github.com/mongodb/morphia/wiki/EntityAnnotation#class-name-in-document-and-how-to-suppress-it)
 
 Please be careful that you follow the ClassPerCollection pattern if you remove the className from your persisted entites.
 
