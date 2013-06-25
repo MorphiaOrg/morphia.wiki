@@ -17,7 +17,7 @@
         - [[SLF4J Logging|SLF4JExtension]]
         - [[JRebel extension|JRebel]]
         - [[GoogleWebToolkit|GoogleWebToolkit]]
-    - [[Manually Mapping objects to/from MongoDB|DBObjects]]
+    - Mapping objects to/from MongoDB
         - [[Using the Morphia instance|MappingObjects]]
         - [[Programming to interfaces|UsingInterfaces]]
         - [[Using Data Access Objects (DAO)|DAOSupport]]
