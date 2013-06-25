@@ -81,4 +81,4 @@ Yes, you can; look [here](https://github.com/mongodb/morphia/wiki/EntityAnnotati
 Please be careful that you follow the ClassPerCollection pattern if you remove the className from your persisted entites.
 
 ##Question about life cycle methods
-- See the [Lifecycle Methods](https://github.com/mongodb/morphia/wiki/LifecycleMethods) section.
+- See the [Entity Lifecycle](https://github.com/mongodb/morphia/wiki/LifecycleMethods) section.
