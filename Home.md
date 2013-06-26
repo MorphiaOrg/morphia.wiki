@@ -17,6 +17,15 @@ Please continue by reading the QuickStart or looking at a list of [[the annotati
 
 ##Quick start
 
+### Including morphia in your build
+**maven**
+    <parent>
+        <groupId>com.google.code.morphia</groupId>
+        <artifactId>morphia</artifactId>
+        <version>###</version>
+    </parent>
+
+### Sample code
 ```java
 @Entity("employees")
 class Employee {
