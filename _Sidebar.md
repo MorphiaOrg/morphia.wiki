@@ -3,6 +3,7 @@
     - [[Motivation|Motivation]]
     - [[Getting Started|GettingStarted]]
         - [[Dependencies|Dependencies]]
+    - [[Javadocs|Javadoc]]
     - [[Datastore Interface|Datastore]]
     - [[Query Interface|Query]]
     - [[Entity Lifecycle|LifecycleMethods]]
