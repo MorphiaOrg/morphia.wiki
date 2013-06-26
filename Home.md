@@ -18,7 +18,8 @@ Please continue by reading the QuickStart or looking at a list of [[the annotati
 ##Quick start
 
 ### Including morphia in your build
-**maven**
+**Maven**
+
     <parent>
         <groupId>com.google.code.morphia</groupId>
         <artifactId>morphia</artifactId>
