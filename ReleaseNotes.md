@@ -1,8 +1,5 @@
-#1.00
-**unreleased**:
-
-#0.101.0
-**unreleased**:
+# 0.101.0
+**2013-06-25**
 - **Requires** mongodb java driver 2.10.1+
 - Fixed timeout Enable/disable, was opposite of what it says
 - Fix geospatial sphere option
@@ -10,14 +7,14 @@
 - Validate/Translate sort/order in Query
 - And more... https://code.google.com/p/morphia/issues/list?can=1&q=label%3AMilestone-Release0.99.1
 
-#0.99.1=
+# 0.99.1=
 **unreleased**:
 - **Requires** mongodb java driver 2.7+
 - Added `Helper` object to get Query/Datastore internals useful for the driver methods on DB/DBCollection/DBCursor/...
 - `GridFS` support for mappings
 - Validate and translate sort fields.
 
-#0.99
+# 0.99
 **2011-01-26**:
 - **Requires** mongodb java driver 2.3+
 - Sparse index support in `@Indexed` (for mongodb 1.7.4+)
@@ -31,7 +28,7 @@
 - cleaned up maven versions in repo
 - Misc bugs and improvements
 
-#0.98
+# 0.98
 **2010-11-30**:
 - **Requires** mongodb java driver 2.3+
 - DOA is now an interface and moved to dao package, along with BasicDAO
@@ -44,7 +41,7 @@
 - Support for migrating from a single item to an array/collection.
 - various bugs ;)
 
-#0.97.1
+# 0.97.1
 **2010-11-22**:
 - Bug fixes:
  - Issue #161
@@ -52,7 +49,7 @@
  - Issue #164
  - Issue #166
 
-#0.97
+# 0.97
 **2010-11-12**:
 - **Requires** mongodb java driver 2.2+
 - "or" query support (experimental)
@@ -73,7 +70,7 @@
 
 
 
-#0.96
+# 0.96
 **2010-10-06**:
 - Added support for `@Id Map id` ; the Map part
 - fixed bug with query `doesNotExist()`
@@ -82,7 +79,7 @@
 - various Converter enhancements (support in lists and maps with @Embedded)
 - 1.5 Java support back
 
-#0.95
+# 0.95
 **2010-08-23**:
 - **Requires** mongodb java driver 2.1
 - `WriteConcern` defaults to Safe (Strict) (see `Datastore.set/getWriteConcern()` to change)
@@ -99,7 +96,7 @@
 - New internal logging abstraction (to support better perf./parity for other loggers)
 - bug fixes
 
-#0.94
+# 0.94
 **2010-07-14**:
 - Added support for [custom @Id classes](https://github.com/mongodb/morphia/issues/37)(embed complex type)
 - Added `@AlsoLoad` to load renamed fields
@@ -112,7 +109,7 @@
 - Better query validation error messages and less false-positives
 - Bug fixes
 
-#0.93
+# 0.93
 **2010-06-13**:
 - Requires mongodb java 2.0 driver
 - Rewrote must of the framework from 0.92 state.

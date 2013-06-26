@@ -1,4 +1,4 @@
-#Entity Annotation
+# Entity Annotation
 
 If you want to store your class instance in Mongo via Morphia, the first thing you need to do is annotate your class as an `@Entity`:
 
@@ -11,7 +11,7 @@ public class Hotel {
 }
 ```
 
-##Name + Constructor
+## Name + Constructor
 You can also optionally set a name for your MongoDB `DBCollection` name.
 You will also need a (no-args) default constructor.
 
@@ -27,7 +27,7 @@ public class Hotel {
 
 Note that your default constructor does not need to be public, it can also be protected or private.
 
-##Class name in document and how to suppress it
+## Class name in document and how to suppress it
 
 The `@Entity` annotation provides another optional parameter to not store the class name in the document.
 
@@ -47,12 +47,12 @@ The default behavior is to store the class name in the document.
 
 Ex.
 ```java
-@Entity("animals") abstract class Animal { String name; } 
-@Entity("animals") Cat extends Animal { ... } 
-@Entity("animals") Dog extends Animal { ... } 
+@Entity("animals") abstract class Animal { String name; }
+@Entity("animals") Cat extends Animal { ... }
+@Entity("animals") Dog extends Animal { ... }
 
 //And then performing the following query...
-List<Animal> animals = ds.createQuery(Animal.class).asList(); 
+List<Animal> animals = ds.createQuery(Animal.class).asList();
 ```
 
 As you can see, without the class name stored in the document, Morphia wouldn't know which class to actually create.
@@ -60,7 +60,7 @@ As you can see, without the class name stored in the document, Morphia wouldn't 
 If you are only storing a single entity type in the collection and you are concerned about datasize, it would be safe to add the noClassnameStored=true parameter to the Entity annotation.
 
 
-##@Id
+## @Id
 Classes annotated with `@Entity` require unique `@Id` values; these values are stored in the MongoDB "_id" field, which has a unique index requirement. The Hotel class above would have:
 
 
@@ -76,7 +76,7 @@ public class Hotel {
 
 Mongo will generate the Id for your new objects, so you don't need to worry about that. It will be stored as an `ObjectId`; If you use any other type than ObjectId you must set the value yourself.
 
-##@Indexed
+## @Indexed
 
 This annotation applies an index to a field.  The indexes are applied when the datastore.ensureIndexes() method is called... more on this below.
 
@@ -89,7 +89,7 @@ public class Product {
     @Id
     private ObjectId id;
 
-    @Indexed(value=IndexDirection.ASC, name="upc", unique=true, dropDups=true) 
+    @Indexed(value=IndexDirection.ASC, name="upc", unique=true, dropDups=true)
     private String upcSymbol;
 ...
 }
@@ -97,18 +97,18 @@ public class Product {
 
 The parameters are:
 
-**value:** Indicates the direction of the index; IndexDirection.ASC 
-(ascending), IndexDirection.DESC (descending), IndexDirection.BOTH 
-(both), default is ascending 
+**value:** Indicates the direction of the index; IndexDirection.ASC
+(ascending), IndexDirection.DESC (descending), IndexDirection.BOTH
+(both), default is ascending
 
-**name:** The name of the index to create; default is to let the mongodb 
+**name:** The name of the index to create; default is to let the mongodb
 create a name (in the form of key1_1/-1_key2_1/-1...
 
-**unique:** Creates the index as a unique value index; inserting 
-duplicates values in this field will cause errors, default false 
+**unique:** Creates the index as a unique value index; inserting
+duplicates values in this field will cause errors, default false
 
-**dropDups:** Tells the unique index to drop duplicates silently when 
-creating; only the first will be kept. default false 
+**dropDups:** Tells the unique index to drop duplicates silently when
+creating; only the first will be kept. default false
 
 **Datastore.ensureIndexes()** needs to be called to apply the indexes to MongoDB.  The method should be called after you have registered your entities with Morphia. It will then synchronously create your indexes. This should probably be done each time you start your application.
 
@@ -124,7 +124,7 @@ ds.ensureIndexes(); //creates all defined with @Indexed
 
 You can read more about MongoDB indexes here, http://www.mongodb.org/display/DOCS/Indexes
 
-##Embedded
+## Embedded
 
 You can also choose to create a class that will be embedded in the Entity, we use the `@Embedded` annotation in this case. For example, the `Hotel` class above might have an `Address`. The Address would be an inseparable part of the `Hotel`, would not have its own ID, and would not be stored in a separate `collection`. In this case we would annotate the Address class as `@Embedded`:
 

@@ -1,15 +1,15 @@
-#Introduction
+# Introduction
 
-This is a simple extension to Morphia to process JSR303 Validation Annotations.
+This is a simple extension to Morphia to process JSR 303 Validation Annotations.
 
-#Using
+# Using
 Add this at the start of your application (or wherever you create your morphia instances).
 
-```java
+`````java
 new ValidationExtension(morphia);
-```
+`````
 
-###Example
+### Example
 
 Here is a simple example using (as an example) Hibernate validation:
 
@@ -26,20 +26,21 @@ public class Userlike {
 
 ```
 
-#Implementation
+# Implementation
 
-This is a lightweight wrapper around the JSR303 API. It installs a simple global entity interceptor which listens to all [life-cycle methods](LifecycleMethods) needed for validation. You can use any implementation of JSR303 by just adding it to the classpath.
+This is a lightweight wrapper around the JSR 303 API. It installs a simple global entity interceptor which listens to all [life-cycle
+methods](LifecycleMethods) needed for validation. You can use any implementation of JSR 303 by just adding it to the classpath.
 
 You can look at the code [here](https://github.com/mongodb/morphia/blob/master/validation/src/main/java/com/google/code/morphia/validation/ValidationExtension.java).
 
-##Dependencies
+## Dependencies
 
-###Manual
+### Manual
 - [Hibernate Validation](http://www.hibernate.org/subprojects/validator.html)(4.1.0)
 
-###Maven
-- If you use Maven to manage your project, you can reference Morphia as a dependency.
-    - Project Settings: 
+### Maven
+
+If you use Maven to manage your project, you can reference Morphia as a dependency:
 ```xml
 <dependency>
 	<groupId>com.google.code.morphia</groupId>

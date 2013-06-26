@@ -1,4 +1,4 @@
-#Embedding Objects
+# Embedding Objects
 
 We're often dealing with an object structure that does not just have a flat list of fields, but rather a tree of objects. For example, look at the following classes:
 

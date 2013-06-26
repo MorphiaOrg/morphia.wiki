@@ -1,12 +1,8 @@
-#summary Using Lists, Sets, and Maps.
-
-#Using Collections
+# Using Collections
 
 Morphia supports collections (List, Set, Map) and arrays (Integer[]).
 
 ```java
-...
-
 private Set<String> tags;
 
 private Map<String,Translation> translations;

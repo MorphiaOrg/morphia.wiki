@@ -1,9 +1,9 @@
-#Introduction
+# Introduction
 The Query interface is pretty straight forward. It allows for certain filter criteria (based on fields), sorting, an offset, and limiting of the number of results.
 
 The query implementation also implements the the `QueryResults` interface which allows access to the data from the query.
 
-#Filter
+# Filter
 
 The generic `.filter(criteria, value) ` syntax is supported. The criteria is a composite of the field name and the operator ("field >", or "field in"). All criteria are implicitly combined with a logical "and".
 
@@ -21,7 +21,7 @@ Query q = ds.createQuery(MyEntity.class).filter("foo >", 12).filter("foo <", 30)
 
 ```
 
-##Operators
+## Operators
 
 The operators used in `filter(...)` match the MongoDB query operators very closely.
 
@@ -39,7 +39,7 @@ The operators used in `filter(...)` match the MongoDB query operators very close
 | ... | ... |
 
 
-#Fluent Interface
+# Fluent Interface
 
 Along with the `.filter(...)` method there are fluent query methods as well. These provide a more readable (like in the english language sense) form.
 
@@ -53,7 +53,7 @@ q.field("bar").lessThan(40);
 
 ```
 
-##Methods
+## Methods
 
 | method | operation | comment |
 | ------ | --------- | ------- |
@@ -68,10 +68,10 @@ q.field("bar").lessThan(40);
 |hasThisElement | $elemMatch | |
 |sizeEq | $size | |
 
-###Geo-spatial
+### Geo-spatial
 
 All of the geo-spatial query methods break down into "near, and within". All of the `near` queries will produce results in order of distance, closest first. All of the methods below also accept a final parameter of `spherical` to indicate if they should use the new `$sphere` option.
-  
+
 | method | operation | comment |
 | ------ | --------- | ------- |
 |near(x,y) | $near | |
@@ -86,7 +86,7 @@ static private class Place {
 	protected String name = "";
 	@Indexed(IndexDirection.GEO2D)
 	protected double[] loc = null;
-	
+
 	public Place(String name, double[] loc) {
 		this.name = name;
 		this.loc = loc; }
@@ -100,7 +100,7 @@ ds.save(place1);
 Place found = ds.find(Place.class).field("loc").near(0, 0).get();
 ```
 
-###Or
+### Or
 
 Using the fluent query interface you can also do "or" queries like this:
 ```java
@@ -108,13 +108,13 @@ Query<Person> q = ad.createQuery(Person.class);
 q.or(
 	q.criteria("firstName").equal("scott"),
 	q.criteria("lastName").equal("scott")
-); 
+);
 
 ```
 
 **Note**: In this example the method `criteria` is used. It you use `field}} as one of the `or` parameters then you will get a compiler error.
 
-#Fields
+# Fields
 
 Field names can be used much like they can in [native mongodb queries](http://www.mongodb.org/display/DOCS/Advanced+Queries), with ["dot" notation](http://www.mongodb.org/display/DOCS/Dot+Notation+(Reaching+into+Objects)).
 
@@ -125,13 +125,13 @@ Query q = ds.find(Person.class, "addresses.city", "San Francisco");
 
 ```
 
-#Validation
+# Validation
 
 Validation is done on the field names, and data types used. If a field name is not found on the java class specified in the query then an exception is thrown. If the field name is in "dot" notation then each part of the expression is checked against your java object graph (with the exception of a map, where the key name is skipped).
 
 Problems in the data type (comparing the field type and parameter type) are logged as warnings since it is possible that the server can coerce the values, or that you meant to send something which didn't seem to make sense; The server uses the byte representation of the parameter so some values can match even if the data types are different (numbers for example).
 
-##Disabling Validation
+## Disabling Validation
 
 Validation can be disabled by calling `disableValidation()` as the beginning of the query definition, or anywhere within you query.
 
@@ -146,7 +146,7 @@ Query q = ds.createQuery(MyEntity.class).disableValidation().filter("someOldFiel
 ```
 
 
-#Sort
+# Sort
 You can sort by a field, or multiple fields in ascending or descending order.
 
 ```java
@@ -158,7 +158,7 @@ Query q = ds.createQuery(MyEntity.class).filter("foo >", 12).order("-dateAdded")
 Query q = ds.createQuery(MyEntity.class).filter("foo >", 12).order("dateAdded, -foo");
 ```
 
-#Limit
+# Limit
 
 You can also limit for the number of elements.
 
@@ -167,7 +167,7 @@ Datastore ds = ...
 Query q = ds.createQuery(MyEntity.class).filter("foo >", 12).limit(100);
 ```
 
-#Offset (skip)
+# Offset (skip)
 
 You can also ask the server to skip over a number of elements on the server by specifying an offset value for the query. This will less efficient than a range filter using some field, for pagination for example.
 
@@ -176,7 +176,7 @@ Datastore ds = ...
 Query q = ds.createQuery(MyEntity.class).filter("foo >", 12).offset(1000);
 ```
 
-#Ignoring Fields
+# Ignoring Fields
 
 MongoDB also supports only returning certain fields. This is a little strange in application but it is an important way to trim parts off of embedded graphs. This will lead to partial entities and should be used sparingly, if at all.
 
@@ -204,7 +204,7 @@ vak = e.getBar(); // fields returned
 ```
 
 
-#Returning Data
+# Returning Data
 
 To return your data just call one of the `QueryResults` methods. None of these methods affect the Query. They will leave the Query alone so you can continue to use it to retrieve new results by calling these methods again.
 

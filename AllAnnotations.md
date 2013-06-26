@@ -2,26 +2,24 @@
 
 Below is a list of all the annotations and a brief descriptions of how to use them.
 
-Note: In java the default attribute for an annotations can be used without a name. The name of the default attribute is always **value**. Any time you see `@MyAnnotation("arg")` it can be re-written as `@MyAnnotation(valeu = "arg")`, and must be if you add additional attributes.  
-  
-##Entity
+## Entity
 Marks entities to be stored directly in a collection. Look [here](EntityAnnotation) for more examples.
 
 This annotations is optional in most cases. There is no harm in including it to be more verbose, and make clear the intention for the class.
 
-###Collection Name
+### Collection Name
 Attribute name: **value**
 ```java
 @Entity("name")
 ```
 
-###Capped
+### Capped
 Attribute name: **cap**
 ```java
 @Entity(cap = @CappedAt(...))
 ```
 
-###Do not store classname
+### Do not store classname
 Attribute name: **noClassnameStored**
 ```java
 @Entity(noClassnameStored = true)
@@ -29,20 +27,20 @@ Attribute name: **noClassnameStored**
 
 This attribute is temporary until polymorphism is completed.
 
-##Indexes
+## Indexes
 
 In addition to being able to declare an index on a single field you can also declare the indexes at the class level. This allows you to create more than just a single field index; it allows you to create compound indexes with multiple fields.
 
-###Compound Indexes
+### Compound Indexes
 Compound indexes are indexes that include several fields, in a specific order. They are annotated on the the class itself since they include multiple fields. As an example imagine you have a collection that stores changes made by a user. If you want to be able to quickly query recent changes for a given user, you would want to create an index containing both user and date; the order of the fields is significant so please read up on the mongo side of things for optimal performance.
 ```java
 @Entity // this is require to know where the indexes are to be created
 @Indexes( @Index("user, -date") )
-public class ChangeLog{
- Date date;
- String user;
- Record changedRecord;
-} 
+public class ChangeLog {
+   Date date;
+   String user;
+   Record changedRecord;
+}
 ```
 
 The minus on "-date" indicates that the field is indexed in descending order making it quicker to sort from most recent to oldest. This is the same syntax used when sorting or ordering results from a query.
@@ -59,37 +57,40 @@ And now you will have two compound indexes on that collection.
 If you like you can also define single field indexes in this fashion as well; it is recommended that you don't since it is more error prone.
 
 
-##Id
+## Id
 Marks a field in an `@Entity` to be the "_id" field in mongodb.
 
 ```java
 @Entity
 class Myclass {
-   @Id ObjectId id = new ObjectId();
+   @Id
+   private ObjectId id = new ObjectId();
    ...
 }
 ```
 
-##Property
+## Property
 See [PropertyAnnotation](PropertyAnnotation)
 
-##Transient
-The field with not be persisted.
+## Transient
+The field willgi not be serialized in to mongodb.
 
-##Serialized
-The field with be converted to binary, and persisted.
+## Serialized
+The field will be converted to binary and persisted.
 
-##NotSaved
-The field will not be saved, but can be loaded. Good for data migration.
+## NotSaved
+The field will not be saved but can be loaded. Good for data migration.
 
-##AlsoLoad
+## AlsoLoad
 The field will can be loaded as any of the supplied names. Good for data migration.
 
-##Indexed
+## Indexed
 The field will be indexed. See [the datastore docs](Datastore).
 
-##Version
-Marks a field in an `@Entity` to control optimistic locking for that entity. If the versions change while modifying an entity a `ConcurrentModificationExceptio`n will be throw in the write method (save/delete/etc). This field will be automatically managed for you -- there is no need to set a value and you should not do so anyway.
+## Version
+Marks a field in an `@Entity` to control optimistic locking for that entity. If the versions change while modifying an entity a
+`ConcurrentModificationException` will be throw in the write method (save/delete/etc). This field will be automatically managed for you
+-- there is no need to set a value and you should not do so anyway.
 
 ```java
 @Entity
@@ -99,8 +100,9 @@ class Myclass {
 }
 ```
 
-##Reference
-Marks fields as stored in another collection and which are linked (by a dbref reference field). When the Entity is loaded, so is the (direct) reference. 
+## Reference
+Marks fields as stored in another collection and which are linked (by a dbref reference field). When the Entity is loaded,
+the referenced Entity is also loaded.
 
 Attribute name: **lazy**
 
@@ -116,8 +118,8 @@ The class type to create for these references
 
 Look [here](ReferenceAnnotation) for more examples.
 
-##Embedded
+## Embedded
 Allows customization of certain options. Look [here](EmbeddedAnnotation) for more examples.
 
-##Lifecycle Annotations
+## Lifecycle Annotations
 See the this [page](LifecycleMethods).

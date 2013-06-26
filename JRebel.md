@@ -1,8 +1,8 @@
-#Introduction
+# Introduction
 
 This is a simple extension to Morphia to make classes being re-mapped to morphia, once they are reloaded by JRebel.
 
-##Prerequisits
+## Prerequisites
 
 Of course you need to run JRebel (http://zeroturnaround.com) for this extension to be useful.
 On top of that, you need to tell JRebel about the Plugin. In order to do that, add the following two new Elements to the VM startup command:
@@ -19,18 +19,18 @@ If you´re using Eclipse with the JRebel Plugin this can be skipped and instead 
 - add the plugin jar, OK
 - Choose custom, add key "rebel.morphia" with value of "true"
 
-#Using
+# Using
 Register the Extension to your Morphia instance
 
 ```java
 new JRebelExtension(morphia);
 ```
 
-##Dependencies
+## Dependencies
 
-###Maven
+### Maven
 - If you use Maven to manage your project, you can reference the Extension as a dependency.
-  - Project Settings: 
+  - Project Settings:
 ```xml
 <dependency>
 	<groupId>com.google.code.morphia</groupId>

@@ -1,4 +1,4 @@
-#Programming to Interfaces
+# Programming to Interfaces
 
 In our domain objects, we are often dealing with interfaces. We therefore do not necessarily know the exact implementation type at compile time. Consider the following classes:
 
@@ -40,9 +40,11 @@ public class ShapeContainer {
 }
 ```
 
-Now we want to store the Shape Container in Mongo. The only problem for Morphia when dealing with interfaces is knowing which implementation class to instantiate. That is, when retrieving the first shape from Mongo, how does Morphia know whether to map it to a Rectangle or a Circle?
+Now we want to store the Shape Container in Mongo. The only problem for Morphia when dealing with interfaces is knowing which
+implementation class to instantiate. That is, when retrieving the first shape from Mongo, how does Morphia know whether to map it to a Rectangle or a Circle?
 
-Morphia solves this by storing a value in the Mongo document, called "className", which holds the full class name of the Java object being stored in the document.
+Morphia solves this by storing a value in the Mongo document, called "className", which holds the full class name of the Java object
+being stored in the document.
 
 We just need to make sure that all the implementation classes are added to the Morphia instance:
 

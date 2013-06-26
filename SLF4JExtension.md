@@ -1,22 +1,22 @@
-#Introduction
+# Introduction
 
 This is a simple extension to Morphia to redirect logging to SFL4J.
 
-#Using
+# Using
 Add this at the start of your application. It is done once, statically.
 
 ```java
 MorphiaLoggerFactory.registerLogger(SLF4JLoggerImplFactory.class);
 ```
 
-##Dependencies
+## Dependencies
 
-###Manual
+### Manual
 - [SLF4J](http://www.slf4j.org)
 
-###Maven
-- If you use Maven to manage your project, you can reference Morphia as a dependency.
- - Project Settings: 
+### Maven
+
+If you use Maven to manage your project, you can reference Morphia as a dependency:
 ```xml
 <dependency>
         <groupId>com.google.code.morphia</groupId>

@@ -1,4 +1,4 @@
-#Referencing Objects
+# Referencing Objects
 
 Mongo references are references from one document (object) to another within the database. Consider the following classes:
 
@@ -26,9 +26,11 @@ public class Author {
 }
 ```
 
-The question here is: _How do we annotate the author field in BlogEntry?_ We could of course use the @Embedded annotation, but that does not make sense here, since we don't want to store the Author with every BlogEntry instance. Instead we want multiple blog entries to reference a single Author document in Mongo.
+The question here is: _How do we annotate the author field in BlogEntry?_ We could of course use the `@Embedded` annotation,
+but that does not make sense here, since we don't want to store the Author with every BlogEntry instance. Instead we want multiple blog
+entries to reference a single Author document in Mongo.
 
-For this case we use the @Reference annotation:
+For this case we use the `@Reference` annotation:
 
 ```java
 import com.google.code.morphia.annotations.Entity;
@@ -69,11 +71,14 @@ public class Author {
 }
 ```
 
-One very important thing to mention when working with references: _The referenced object must have been saved in Mongo before saving the object referencing it._
+One very important thing to mention when working with references: _The referenced object must have been saved in Mongo before saving
+the object referencing it._
 
-This makes sense, really. In terms of the example above, it means that you must already have an Author in the database before you can create a BlogEntry.
+This makes sense, really. In terms of the example above, it means that you must already have an Author in the database before you can
+create a BlogEntry.
 
-By default, Morphia uses the field name as the value name in Mongo. This can be overridden by specifying a name on the @Reference annotation:
+By default, Morphia uses the field name as the value name in Mongo. This can be overridden by specifying a name on the `@Reference`
+annotation:
 
 ```java
     @Reference("blog_authors")

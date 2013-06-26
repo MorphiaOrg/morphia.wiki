@@ -1,4 +1,4 @@
-#Dependencies
+# Dependencies
 
 Morphia depends on the following third party JARs:
 - The [MongoDB java driver](http://github.com/mongodb/mongo-java-driver/downloads) (see the required version for each [Morphia Release](ReleaseNotes)
@@ -8,16 +8,15 @@ Morphia depends on the following third party JARs:
 
 If you use [Maven](http://maven.apache.org) to build your project, it will automatically download all dependencies for you.
 
-#Including Morphia (in your project)
+# Including Morphia (in your project)
 
-##Manually
+## Manually
 
-Add the dependencies above to your class-path and compile.
+Add the dependencies above to your classpath and compile.
 
-##Through Maven
+## Through Maven
 
-- If you use Maven to manage your project, you can reference Morphia as a dependency.
-- Project Settings: 
+If you use Maven to manage your project, you can declare morphia as a dependency:
 
 ```xml
 <dependency>
@@ -25,7 +24,7 @@ Add the dependencies above to your class-path and compile.
 	<artifactId>morphia</artifactId>
 	<version>###</version>
 </dependency>
-<!-Optional Jars (for certain features) but required by maven for bulding. -->
+<!-Optional Jars (for certain features) but required by maven for building. -->
 <dependency>
 	<groupId>cglib</groupId>
 	<artifactId>cglib-nodep</artifactId>
@@ -42,6 +41,8 @@ Add the dependencies above to your class-path and compile.
 </dependency>
 ```
 
-##From Source
+## From Source
 
-You can check out from subversion and build it yourself. You will need [Maven](http://maven.apache.org) for this. After you've [checked out](https://github.com/mongodb/morphia.git) the project, change into the morphia directory, and run `mvn install` (**Note**: Will need to have Mongo running locally for the tests to pass).
+You can check out from github and build it yourself. You will need [Maven](http://maven.apache.org) for this. After you've
+[checked out](https://github.com/mongodb/morphia.git) the project, change into the morphia directory, and run `mvn install`
+(**Note**: Will need to have Mongo running locally for the tests to pass).

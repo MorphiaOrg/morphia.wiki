@@ -1,8 +1,8 @@
-#Mapping Objects
+# Mapping Objects
 
 Once we've annotated our objects, most of the hard work is done. Now all we need to do is create an instance of Morphia, tell it which classes we want to map, and then we can start mapping between Mongo documents and Java objects.
 
-##Create a Morphia instance
+## Create a Morphia instance
 
 The first thing you need to do is create a Morphia instance, and tell it which classes you want to map. It is recommended that you create this instance once, and reuse it.
 
@@ -24,10 +24,10 @@ You can also tell Morphia to scan a package, and map all classes found in that p
 morphia.mapPackage("my.package.with.only.mongo.entities");
 ...
 ```
-##Advanced Usage
+## Advanced Usage
 It is possible to manually use the morphia instance to map to and from DBObjects to interact with the java driver directly. Below are some examples of how to do this.
 
-###Mapping a Java for Persistence
+### Mapping a Java for Persistence
 It is possible to manually use the morphia instance to map to and from DBObjects to interact with the java driver directly. Here is an example of that.
 
 Let's say we have a blog entry object, and we want to save it to a collection in a Mongo database. We just call the toDBObject() method on our morphia instance, passing the Java object. We can then save the resulting DBObject directly to Mongo.
@@ -48,7 +48,7 @@ db.getCollection("BlogEntries").save(blogEntryDbObj);
 
 Our blog entry object is now saved to Mongo.
 
-###Retrieving a Java from MongoDB
+### Retrieving a Java from MongoDB
 Now let's look at the other direction: creating a Java object from a document in the Mongo database. This is also simple. We just call the fromDBObject() method on our Morphia instance, passing in the DBObject retrieved from Mongo:
 
 ```java

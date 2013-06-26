@@ -1,11 +1,11 @@
-#Storing your POJOs in MongoDB?
+# Storing your POJOs in MongoDB?
 
 Morphia makes that very easy. Here's what you need to do.
-##Libs
+## Libs
 
 Go take care of getting the [Dependencies](Dependencies) for your project.
 
-##Annotate your Java classes
+## Annotate your Java classes
 
 Let's imagine we have the following simple classes:
 
@@ -81,7 +81,7 @@ You can see that all the basic fields are automatically mapped by Morphia. If yo
 
 Also note that we had to add a new field "id" to our Hotel class. The "id" value can be any persist-able type; like an int, uuid, or other object. If you want an auto-generated value just declare it as an `ObjectId`. If you don't use an `ObjectId` you must set the value before saving.
 
-##Prepare the framework
+## Prepare the framework
 
 Next, we create an instance of Morphia, and map the classes we want to use:
 
@@ -95,9 +95,9 @@ Datastore ds = morphia.createDatastore(mongo, "my_database");
 ...
 ```
 
-Mapping the classes at the beginning of your application is a good practice. It allows the system to validate your classes and prepare for storing the data, and retrieving it. You can also do a few other that are only required once at this time.  
+Mapping the classes at the beginning of your application is a good practice. It allows the system to validate your classes and prepare for storing the data, and retrieving it. You can also do a few other that are only required once at this time.
 
-##Persisting POJOs
+## Persisting POJOs
 
 Now we can use the Datastore instance to save classes with MongoDB. To save a Hotel in Mongo:
 
@@ -150,7 +150,7 @@ fourStarHotels = ds.find(Hotel.class).field("stars").greaterThenEq(4).asList();
 ```
 
 
-##Data Access Object (DAO) Support
+## Data Access Object (DAO) Support
 
 To take advantage of the basic Morphia DAO support:
 
