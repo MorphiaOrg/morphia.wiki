@@ -13,7 +13,7 @@ experience.
 - GWT support (entities are just POJOs) -- (GWT ignores annotations)
 - Advanced mapper which allows raw conversion, `void toObject(DBObject)` or ` DBObject fromObject(Object)`
 
-Please continue by reading the QuickStart or looking at a list of AllAnnotation.
+Please continue by reading the QuickStart or looking at a list of [[the annotations|AllAnnotations]].
 
 ##Quick start
 
