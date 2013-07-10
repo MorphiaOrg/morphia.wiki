@@ -6,6 +6,7 @@
 - Fix validation for Index on Embedded object fields in an array
 - Validate/Translate sort/order in Query
 - And more... https://code.google.com/p/morphia/issues/list?can=1&q=label%3AMilestone-Release0.99.1
+- Git changes https://github.com/mongodb/morphia/compare/0.99...0.101.0
 
 # 0.99.1=
 **unreleased**:
