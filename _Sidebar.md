@@ -1,4 +1,5 @@
 - [[The 2 minute intro|QuickStart]]
+- [[Release Notes|ReleaseNotes]]
 - User's Guide
     - [[Motivation|Motivation]]
     - [[Getting Started|GettingStarted]]
