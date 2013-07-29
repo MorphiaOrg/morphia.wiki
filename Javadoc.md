@@ -1,4 +1,4 @@
-[Current](https://rawgithub.com/wiki/mongodb/morphia/javadoc/0.102/apidocs/index.html)
+## [Current](https://rawgithub.com/wiki/mongodb/morphia/javadoc/0.102/apidocs/index.html)
 
 [0.101.0](https://rawgithub.com/wiki/mongodb/morphia/javadoc/0.101.0/apidocs/index.html)
 
