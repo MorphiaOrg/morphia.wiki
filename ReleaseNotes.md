@@ -1,3 +1,11 @@
+# 0.102
+**2013-07-29**
+- 2D and TTL index support added
+- Primitive mapping updates
+- Querying support fixed for nested objects
+- Many [issues](https://github.com/mongodb/morphia/issues?milestone=2&page=1&state=closed) resolved
+- [Git changes](https://github.com/mongodb/morphia/compare/0.101.0...0.102)
+
 # 0.101.0
 **2013-06-25**
 - **Requires** mongodb java driver 2.10.1+
