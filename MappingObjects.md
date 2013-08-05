@@ -67,4 +67,4 @@ BlogEntry blogEntry = morphia.fromDBObject(BlogEntry.class, blogEntryDbObj);
 
 That's it! Morphia removes all the error prone boiler plate code you would normally need to map to/from your Java object by hand.
 
-A much cleaner way of managing your objects in Mongo with Morphia is to utilize the (DAO support)[DAOSupport]. That method abstracts Mongo and Morphia inside a Data Access Object (DAO), so your business logic has no dependencies on Morphia.
+A much cleaner way of managing your objects in Mongo with Morphia is to utilize the [DAO support](DAOSupport). That method abstracts Mongo and Morphia inside a Data Access Object (DAO), so your business logic has no dependencies on Morphia.
