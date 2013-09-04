@@ -24,7 +24,7 @@ If you use Maven to manage your project, you can declare morphia as a dependency
 	<artifactId>morphia</artifactId>
 	<version>###</version>
 </dependency>
-<!-Optional Jars (for certain features) but required by maven for building. -->
+<!-- Optional Jars (for certain features) but required by maven for building. -->
 <dependency>
 	<groupId>cglib</groupId>
 	<artifactId>cglib-nodep</artifactId>
