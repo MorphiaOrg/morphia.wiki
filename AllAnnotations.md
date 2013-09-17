@@ -19,7 +19,7 @@ Attribute name: **cap**
 @Entity(cap = @CappedAt(...))
 ```
 
-### Do not store classname
+### Do not store class name
 Attribute name: **noClassnameStored**
 ```java
 @Entity(noClassnameStored = true)
@@ -73,7 +73,7 @@ class Myclass {
 See [PropertyAnnotation](PropertyAnnotation)
 
 ## Transient
-The field willgi not be serialized in to mongodb.
+The field will not be serialized in to mongodb.
 
 ## Serialized
 The field will be converted to binary and persisted.
@@ -94,7 +94,7 @@ Marks a field in an `@Entity` to control optimistic locking for that entity. If 
 
 ```java
 @Entity
-class Myclass {
+class MyClass {
    ...
    @Version Long v;
 }
