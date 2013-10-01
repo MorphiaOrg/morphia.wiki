@@ -3,5 +3,5 @@
 To use morphia with GWT all you need to do is download the gwt module jar and add this to your `.gwt.xml` file:
 
 ```xml
-   <inherits name='com.google.code.morphia.Morphia' />
+   <inherits name='org.mongodb.morphia.Morphia' />
 ```
