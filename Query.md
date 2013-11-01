@@ -1,7 +1,7 @@
 # Introduction
 The Query interface is pretty straight forward. It allows for certain filter criteria (based on fields), sorting, an offset, and limiting of the number of results.
 
-The query implementation also implements the the `QueryResults` interface which allows access to the data from the query.
+The query implementation also implements the `QueryResults` interface which allows access to the data from the query.
 
 # Filter
 
