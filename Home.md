@@ -21,7 +21,7 @@ Please continue by reading the QuickStart or looking at a list of [[the annotati
 **Maven**
 
     <parent>
-        <groupId>com.google.code.morphia</groupId>
+        <groupId>org.mongodb.morphia</groupId>
         <artifactId>morphia</artifactId>
         <version>###</version>
     </parent>
