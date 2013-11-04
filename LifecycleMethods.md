@@ -9,9 +9,7 @@ There are various annotations which can be used to register callbacks on certain
 
 See the AllAnnotation for a full list of the annotations supported.
 ## Examples
-
-[Here](https://github.com/mongodb/morphia/blob/master/morphia/src/test/java/com/google/code/morphia/TestDatastore.java#L90) is a one of
-the test classes.
+[Here](https://github.com/mongodb/morphia/blob/master/morphia/src/test/java/org/mongodb/morphia/TestQuery.java#L63) is a one of the test classes.
 
 All parameters and return values are options in your implemented methods.
 
