@@ -37,10 +37,10 @@ public class Address {
 We want to save instances of these objects to MongoDB. All we need to do is add the Morphia annotations to the class fields we want to persist:
 
 ```java
-import com.google.code.morphia.annotations.Entity;
-import com.google.code.morphia.annotations.Embedded;
-import com.google.code.morphia.annotations.Id;
-import com.google.code.morphia.annotations.Property;
+import org.mongodb.morphia.annotations.Entity;
+import org.mongodb.morphia.annotations.Embedded;
+import org.mongodb.morphia.annotations.Id;
+import org.mongodb.morphia.annotations.Property;
 import org.bson.types.ObjectId;
 
 @Entity
@@ -61,7 +61,7 @@ public class Hotel {
 and
 
 ```java
-import com.google.code.morphia.annotations.Embedded;
+import org.mongodb.morphia.annotations.Embedded;
 
 @Embedded
 public class Address {
@@ -155,8 +155,8 @@ fourStarHotels = ds.find(Hotel.class).field("stars").greaterThenEq(4).asList();
 To take advantage of the basic Morphia DAO support:
 
 ```java
-import com.google.code.morphia.Morphia;
-import com.google.code.morphia.dao.BasicDAO;
+import org.mongodb.morphia.Morphia;
+import org.mongodb.morphia.dao.BasicDAO;
 import com.mongodb.DBCollection;
 import com.mongodb.Mongo;
 
