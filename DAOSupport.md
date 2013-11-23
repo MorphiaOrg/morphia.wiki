@@ -15,6 +15,10 @@ Let's look at how we could use the DAO support to manage blog entries. First of 
 `BasicDAO<T,V>`:
 
 ```java
+import com.mongodb.Mongo;
+import org.mongodb.morphia.Morphia;
+import org.mongodb.morphia.dao.BasicDAO;
+...
 public class BlogEntryDAO extends BasicDAO<BlogEntry, ObjectId> {
     public BlogEntryDAO( Morphia morphia, Mongo mongo ) {
         super(mongo, morphia, "myBlogDb");
