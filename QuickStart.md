@@ -86,7 +86,7 @@ Also note that we had to add a new field "id" to our Hotel class. The "id" value
 Next, we create an instance of Morphia, and map the classes we want to use:
 
 ```java
-import com.google.code.morphia.Morphia;
+import org.mongodb.morphia.Morphia;
 ...
 Mongo mongo = ...;
 Morphia morphia = new Morphia();
