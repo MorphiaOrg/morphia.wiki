@@ -7,7 +7,7 @@ Once we've annotated our objects, most of the hard work is done. Now all we need
 The first thing you need to do is create a Morphia instance, and tell it which classes you want to map. It is recommended that you create this instance once, and reuse it.
 
 ```java
-import com.google.code.morphia.Morphia;
+import  org.mongodb.morphia.Morphia;
 ...
 Morphia morphia = new Morphia();
 morphia.map(BlogEntry.class)
