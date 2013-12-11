@@ -82,7 +82,7 @@ Hotel grandSierra = ds.findAndDelete(ds.get(Hotel.class, "Grand Sierra Resort"))
 
 ## Update Methods
 
-Updates are are applied at the server and allow for complicated but very efficient (when compared to saving the whole entity again) update operations.
+Updates are applied at the server and allow for complicated but very efficient (when compared to saving the whole entity again) update operations.
 
 Say you are tracking the last login for users.  Each time a user successfully enters the site you can update a timestamp, but don't necessarily want to load and resave the whole user document.  You can instead update the user locally and perform an efficient update of just the last login.
 
