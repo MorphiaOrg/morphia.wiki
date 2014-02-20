@@ -20,11 +20,13 @@ Please continue by reading the QuickStart or looking at a list of [[the annotati
 ### Including morphia in your build
 **Maven**
 
-    <parent>
-        <groupId>org.mongodb.morphia</groupId>
-        <artifactId>morphia</artifactId>
-        <version>###</version>
-    </parent>
+```xml
+<parent>
+    <groupId>org.mongodb.morphia</groupId>
+    <artifactId>morphia</artifactId>
+    <version>###</version>
+</parent>
+```
 
 ### Sample code
 ```java
