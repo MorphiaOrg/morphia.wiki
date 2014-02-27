@@ -11,7 +11,7 @@ public class BlogEntry {
 
     private Author author;
 
-    // getters and setters
+    // optional getters and setters
 }
 
 ...
@@ -22,7 +22,7 @@ public class Author {
     private String fullName;
     private String emailAddress;
 
-    // getters and setters
+    // optional getters and setters
 }
 ```
 
@@ -52,7 +52,7 @@ public class BlogEntry {
     @Reference
     private Author author;
 
-    // getters and setters
+    // optional getters and setters
 }
 
 ...
@@ -67,7 +67,7 @@ public class Author {
     private String fullName;
     private String emailAddress;
 
-    // getters and setters
+    // optional getters and setters
 }
 ```
 

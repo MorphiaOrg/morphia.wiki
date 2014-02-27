@@ -16,7 +16,7 @@ public class Hotel {
     private int stars;
     private Address address;
 
-    // ... getters and setters
+    // ... optional getters and setters
 }
 ```
 
@@ -30,7 +30,7 @@ public class Address {
     private String postCode;
     private String country;
 
-    // ... getters and setters
+    // ... optional getters and setters
 }
 ```
 
@@ -54,7 +54,7 @@ public class Hotel {
     @Embedded
     private Address address;
 
-    // ... getters and setters
+    // ... optional getters and setters
 }
 ```
 
@@ -71,7 +71,7 @@ public class Address {
     private String postCode;
     private String country;
 
-    // ... getters and setters
+    // ... optional getters and setters
 }
 ```
 

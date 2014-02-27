@@ -98,7 +98,7 @@ public class Hotel
    @Embedded
    List<Integer> roomNumbers = new ArrayList<Integer>();
 
-   // ... getters and setters
+   // ... optional getters and setters
 }
 
 @Embedded
@@ -109,7 +109,7 @@ public class Address
    private String postalCode;
    private String country;
 
-   // ... getters and setters
+   // ... optional getters and setters
 }
 ```
 
