@@ -98,8 +98,7 @@ public class Product {
 The parameters are:
 
 **value:** Indicates the direction of the index; IndexDirection.ASC
-(ascending), IndexDirection.DESC (descending), IndexDirection.BOTH
-(both), default is ascending
+(ascending), IndexDirection.DESC (descending), default is ascending
 
 **name:** The name of the index to create; default is to let the mongodb
 create a name (in the form of key1_1/-1_key2_1/-1...
