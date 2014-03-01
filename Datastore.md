@@ -77,7 +77,7 @@ One of the underlying features in MongoDB is the ability to do some operations i
 
 ```java
 Datastore ds = ...
-Hotel grandSierra = ds.findAndDelete(ds.get(Hotel.class, "Grand Sierra Resort"));
+Hotel grandSierra = ds.findAndDelete(Hotel.class, "Grand Sierra Resort");
 ```
 
 ## Update Methods
