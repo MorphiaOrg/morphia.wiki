@@ -1,6 +1,6 @@
 # Introduction
 
-This is a simple extension to Morphia to redirect logging to SFL4J.
+This is a simple extension to Morphia to redirect logging to SLF4J.
 
 # Using
 Add this at the start of your application. It is done once, statically.
