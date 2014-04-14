@@ -1,3 +1,5 @@
+**newer releases exist but are missing in this list**
+
 # 0.102
 **2013-07-29**
 - 2D and TTL index support added
@@ -16,7 +18,7 @@
 - And more... https://code.google.com/p/morphia/issues/list?can=1&q=label%3AMilestone-Release0.99.1
 - Git changes https://github.com/mongodb/morphia/compare/0.99...0.101.0
 
-# 0.99.1=
+# 0.99.1
 **unreleased**:
 - **Requires** mongodb java driver 2.7+
 - Added `Helper` object to get Query/Datastore internals useful for the driver methods on DB/DBCollection/DBCursor/...
