@@ -1,4 +1,4 @@
-**Newer releases exist but are missing in this list. For details, see https://github.com/mongodb/morphia/releases**
+**This page is no longer updated. Newer releases exist but are missing in this list. For details, see https://github.com/mongodb/morphia/releases**
 
 # 0.102
 **2013-07-29**
