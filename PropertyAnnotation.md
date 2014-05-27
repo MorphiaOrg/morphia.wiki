@@ -40,7 +40,7 @@ As we showed in the example above, Morphia can also store a java.util.List, java
 If you want to exclude a field from being mapped to Mongo, use the @Transient annotation:
 
 ```java
-import com.google.code.morphia.annotations.Transient;
+import org.mongodb.morphia.annotations.Transient;
 ...
 @Transient private int myTransientInt;
 ...
@@ -49,7 +49,7 @@ import com.google.code.morphia.annotations.Transient;
 By default, Morphia uses the field name as the value name in Mongo. This can be overridden by using the @Property annotation, and specifying a name:
 
 ```java
-import com.google.code.morphia.annotations.Property;
+import org.mongodb.morphia.annotations.Property;
 ...
 @Property("my_integer")
 private int myInt;
