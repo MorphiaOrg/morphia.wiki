@@ -20,10 +20,12 @@ If you use Maven to manage your project, you can declare morphia as a dependency
 
 ```xml
 <dependency>
-	<groupId>com.google.code.morphia</groupId>
+	<groupId>org.mongodb.morphia</groupId>
 	<artifactId>morphia</artifactId>
-	<version>###</version>
+	<!-- See https://github.com/mongodb/morphia/releases for the latest version -->
+	<version>0.107</version>
 </dependency>
+
 <!-- Optional Jars (for certain features) but required by maven for building. -->
 <dependency>
 	<groupId>cglib</groupId>
