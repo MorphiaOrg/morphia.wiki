@@ -33,6 +33,7 @@ entries to reference a single Author document in Mongo.
 For this case we use the `@Reference` annotation:
 
 ```java
+import org.bson.types.ObjectId;
 import org.mongodb.morphia.annotations.Entity;
 import org.mongodb.morphia.annotations.Embedded;
 import org.mongodb.morphia.annotations.Id;
