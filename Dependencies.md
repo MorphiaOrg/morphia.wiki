@@ -1,7 +1,7 @@
 # Dependencies
 
 Morphia depends on the following third party JARs:
-- The [MongoDB java driver](http://github.com/mongodb/mongo-java-driver/downloads) (see the required version for each [Morphia Release](ReleaseNotes)
+- The [MongoDB Java driver](http://github.com/mongodb/mongo-java-driver/downloads) (see the required version for each [Morphia release](ReleaseNotes))
 - Optional (but needed if you use Maven)
     - [CGLib](http://sourceforge.net/projects/cglib/files/)
     - [ProxyToys](http://proxytoys.codehaus.org/download.html)
