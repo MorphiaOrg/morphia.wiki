@@ -3,7 +3,7 @@
 If you want to store your class instance in Mongo via Morphia, the first thing you need to do is annotate your class as an `@Entity`:
 
 ```java
-import com.google.code.morphia.annotations.Entity;
+import org.mongodb.morphia.annotations.Entity;
 
 @Entity
 public class Hotel {
