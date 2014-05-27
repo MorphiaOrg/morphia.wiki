@@ -33,7 +33,7 @@ new JRebelExtension(morphia);
   - Project Settings:
 ```xml
 <dependency>
-	<groupId>com.google.code.morphia</groupId>
+	<groupId>org.mongodb.morphia</groupId>
 	<artifactId>morphia-jrebel-plug</artifactId>
 	<version>###</version>
 </dependency>
