@@ -31,7 +31,7 @@ public class Userlike {
 This is a lightweight wrapper around the JSR 303 API. It installs a simple global entity interceptor which listens to all [life-cycle
 methods](LifecycleMethods) needed for validation. You can use any implementation of JSR 303 by just adding it to the classpath.
 
-You can look at the code [here](https://github.com/mongodb/morphia/blob/master/validation/src/main/java/com/google/code/morphia/validation/ValidationExtension.java).
+You can look at the code [here](https://github.com/mongodb/morphia/blob/master/validation/src/main/java/org/mongodb/morphia/ValidationExtension.java).
 
 ## Dependencies
 
@@ -43,7 +43,7 @@ You can look at the code [here](https://github.com/mongodb/morphia/blob/master/v
 If you use Maven to manage your project, you can reference Morphia as a dependency:
 ```xml
 <dependency>
-	<groupId>com.google.code.morphia</groupId>
+	<groupId>org.mongodb.morphia</groupId>
 	<artifactId>validation</artifactId>
 	<version>###</version>
 </dependency>
