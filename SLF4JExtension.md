@@ -6,7 +6,7 @@ This is a simple extension to Morphia to redirect logging to SLF4J.
 Add this at the start of your application. It is done once, statically.
 
 ```java
-MorphiaLoggerFactory.registerLogger(SLF4JLogrImplFactory.class);
+MorphiaLoggerFactory.registerLogger(SLF4JLoggerImplFactory.class);
 ```
 
 ## Dependencies
