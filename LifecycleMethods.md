@@ -3,6 +3,7 @@
 There are various annotations which can be used to register callbacks on certain lifecycle events. These include Pre/Post-Persist (Save), and Pre/Post-Load.
 
 - `@PrePersist` - Called before save, it can return a DBObject in place of an empty one.
+- `@PreSave` - Called right before DBCollection.save() is called. Changes made to the entity (POJO) will not be persisted; the DBObject can be passed as an argument (you can add/remove/change values)
 - `@PostPersist` - Called after the save call to the datastore
 - `@PreLoad` - Called before mapping the datastore object to the entity (POJO); the DBObject is passed as an argument (you can add/remove/change values)
 - `@PostLoad` - Called after mapping to the entity
