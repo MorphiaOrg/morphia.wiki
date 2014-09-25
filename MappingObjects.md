@@ -27,7 +27,7 @@ morphia.mapPackage("my.package.with.only.mongo.entities");
 ## Advanced Usage
 It is possible to manually use the morphia instance to map to and from DBObjects to interact with the java driver directly. Below are some examples of how to do this.
 
-### Mapping a Java for Persistence
+### Mapping a Java Object for Persistence
 It is possible to manually use the morphia instance to map to and from DBObjects to interact with the java driver directly. Here is an example of that.
 
 Let's say we have a blog entry object, and we want to save it to a collection in a Mongo database. We just call the toDBObject() method on our morphia instance, passing the Java object. We can then save the resulting DBObject directly to Mongo.
@@ -48,7 +48,7 @@ db.getCollection("BlogEntries").save(blogEntryDbObj);
 
 Our blog entry object is now saved to Mongo.
 
-### Retrieving a Java from MongoDB
+### Retrieving a Java Object from MongoDB
 Now let's look at the other direction: creating a Java object from a document in the Mongo database. This is also simple. We just call the fromDBObject() method on our Morphia instance, passing in the DBObject retrieved from Mongo:
 
 ```java
