@@ -28,9 +28,10 @@ public class BlogEntryDAO extends BasicDAO<BlogEntry, ObjectId> {
 
 Note that DAO uses generics to define a parameter class. This means you don't have to do any casting when using the DAO methods.
 
-Since all the methods are implemented for us, we only need to do two important thing:
-- Implement a constructor. The constructor passes information on to the DAO superclass.
-- Implement finder methods
+Since all the methods are implemented for us, we only need to do two important things:
+
+1. Implement a constructor. The constructor passes information on to the DAO superclass.
+1. Implement finder methods
 
 Now, we can use this class to persist and load blog entries:
 ```java
