@@ -23,7 +23,7 @@ If you use Maven to manage your project, you can declare morphia as a dependency
 	<groupId>org.mongodb.morphia</groupId>
 	<artifactId>morphia</artifactId>
 	<!-- See https://github.com/mongodb/morphia/releases for the latest version -->
-	<version>0.107</version>
+	<version>0.109</version>
 </dependency>
 
 <!-- Optional Jars (for certain features) but required by maven for building. -->
