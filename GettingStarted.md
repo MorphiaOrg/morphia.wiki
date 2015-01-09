@@ -42,4 +42,4 @@ MyEntity e = ds.find(MyEntity.class).field("name").equal("someName").get(); //ge
 The datastore represents a wrapper around the basic mongodb operations (find, save, delete). For each operation you can specify the class
 type you are working with and parameters to the operation.
 
-For more examples, see the [Datastore](Datastore) page.ls
+For more examples, see the [Datastore](Datastore) page.
