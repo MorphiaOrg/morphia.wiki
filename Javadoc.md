@@ -1,4 +1,5 @@
-## [Current](https://rawgithub.com/wiki/mongodb/morphia/javadoc/0.109/index.html)
+## [Current](https://rawgithub.com/wiki/mongodb/morphia/javadoc/0.110/index.html)
+ * [0.110](https://rawgithub.com/wiki/mongodb/morphia/javadoc/0.110/index.html)
  * [0.109](https://rawgithub.com/wiki/mongodb/morphia/javadoc/0.109/index.html)
  * [0.108](https://rawgithub.com/wiki/mongodb/morphia/javadoc/0.108/index.html)
  * [0.107](https://rawgithub.com/wiki/mongodb/morphia/javadoc/0.107/index.html)
