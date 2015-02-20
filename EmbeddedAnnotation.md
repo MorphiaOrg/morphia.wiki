@@ -71,4 +71,4 @@ By default, Morphia uses the field name as the value name in Mongo. This can be 
     @Embedded("blog_comments")
     private List<Comment> comments;
 ```
-Also note that @Embedded can be used hierarchically.  That is, an object can have an embedded object, which itself has embedded objects. 
+Annotating a field with `@Embedded` is optional.  If you're not providing any of the optional values that `@Embedded` supports, you could omit the annotation altogether.  Its use is encouraged as it serves to document developer intent and the rules around omitting certain annotations maybe tightened up in future versions.  Also note that @Embedded can be used hierarchically.  That is, an object can have an embedded object, which itself has embedded objects. 
