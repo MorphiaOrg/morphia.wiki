@@ -44,7 +44,7 @@ If you use Maven to manage your project, you can reference Morphia as a dependen
 ```xml
 <dependency>
 	<groupId>org.mongodb.morphia</groupId>
-	<artifactId>validation</artifactId>
+	<artifactId>morphia-validation</artifactId>
 	<version>###</version>
 </dependency>
 ```
