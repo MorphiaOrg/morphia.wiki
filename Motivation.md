@@ -2,7 +2,7 @@
 
 Many visions have been brought together on this project. As with any project where there are many contributors this project has seen lots of different ideas. The over-arching goal is to provide a fast, easy and obvious way to use the strengths from java with the features of mongodb.
 
-Generally the motivation has come from wanting to work with Plain-Old-Java-Objects (POJO) and to remove some of the knowledge needed to store data in mongodb while providing more fluent and "javaesk" interfaces to the data.
+Generally the motivation has come from wanting to work with Plain-Old-Java-Objects (POJO) and to remove some of the knowledge needed to store data in mongodb while providing more fluent and "java-esque" interfaces to the data.
 
 The basic java driver provides a view of the data as one of nested `Map<String, Object>` which is a very dynamic, but unfortunately less java-like, view of data. The mongodb driver provides a very malleable and consistent view of how to perform queries; however it is somewhat complicated (and cumbersome), but is very complete. The goal of this project is to keep all that control, and power, while making it much easier to integrate with java's principles and best practices.
 
