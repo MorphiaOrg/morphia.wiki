@@ -1,4 +1,4 @@
-# Deprecated
+# New Documentation Site
 
 These pages are being left up (for now) for historical reasons but should be considered legacy.  There is a new [documentation site](http://mongodb.github.io/morphia/) that is being actively developed and maintained.  The source for the new site can be found in the docs directory in the repository.
 
