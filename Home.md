@@ -1,3 +1,10 @@
+# Deprecated
+
+These pages are being left up (for now) for historical reasons but should be considered legacy.  There is a new [documentation site](http://mongodb.github.io/morphia/) that is being actively developed and maintained.  The source for the new site can be found in the docs directory in the repository.
+
+
+***
+
 # Morphia
 Morphia is a lightweight type-safe library for mapping Java objects to/from [MongoDB](http://www.mongodb.org/).  Morphia provides a
 typesafe, and fluent [Query](https://github.com/mongodb/morphia/wiki/Query) API support with (runtime) validation.  Morphia
