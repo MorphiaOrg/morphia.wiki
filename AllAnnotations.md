@@ -82,7 +82,7 @@ The field will be converted to binary and persisted.
 The field will not be saved but can be loaded. Good for data migration.
 
 ## AlsoLoad
-The field can be loaded as any of the supplied names. Good for data migration.
+The field will can be loaded as any of the supplied names. Good for data migration.
 
 ## Indexed
 The field will be indexed. See [the datastore docs](Datastore).
@@ -122,4 +122,4 @@ Look [here](ReferenceAnnotation) for more examples.
 Allows customization of certain options. Look [here](EmbeddedAnnotation) for more examples.
 
 ## Lifecycle Annotations
-See this [page](LifecycleMethods).
+See the this [page](LifecycleMethods).
