@@ -133,7 +133,7 @@ Problems in the data type (comparing the field type and parameter type) are logg
 
 ## Disabling Validation
 
-Validation can be disabled by calling `disableValidation()` as the beginning of the query definition, or anywhere within you query.
+Validation can be disabled by calling `disableValidation()` as the beginning of the query definition, or anywhere within your query.
 
 ```java
 Datastore ds = ...
