@@ -29,7 +29,7 @@ public class Address {
 
 As a rule of thumb, you should use `@Embedded` for objects that are dependent on the parent object (and therefore have no life outside it), and are not shared between objects. If you need to reference another collection object, look at `@Reference`, or storing a `Key` instead.
 
-We just annotate the above classes with `@Property` and `@Embedded`:
+We just annotate the above classes with `@Entity` and `@Embedded`:
 
 ```java
 @Entity
