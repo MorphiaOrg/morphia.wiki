@@ -108,6 +108,8 @@ Attribute name: **lazy**
 
 Instead of loading the referenced field with the Entity, it will be lazily loaded on the first method call of the proxy instance.
 
+__Note__: Lazy references are implemented using cglib proxies. These proxies have the limitation that proxied methods cannot be final. Your referenced Entity therefore cannot have final getters. If they do, the return value of those getters **will be null**. 
+
 Attribute name: **ignoreMissing**
 
 When loading bad references won't generate an exception
