@@ -1,1 +1,1 @@
-The documentation has been moved.  Please visit [here](http://mongodb.github.io/morphia/) to find the latest documentation.
+The documentation has been moved.  Please visit [here](http://morphiaorg.github.io/morphia/) to find the latest documentation.
